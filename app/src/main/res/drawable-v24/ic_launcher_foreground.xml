@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle wireless signal waves radiating from top of remote -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M39.5,24.5 A19,19 0 0,1 68.5,24.5"
+        android:strokeAlpha="0.85"
+        android:strokeColor="#64E8E0"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45.5,29 A11.5,11.5 0 0,1 62.5,29"
+        android:strokeAlpha="0.95"
+        android:strokeColor="#9DF5EE"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+
+    <!-- Slightly tilted sleek aluminum remote (Apple TV Siri Remote silhouette) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="56"
+        android:rotation="8">
+
+        <!-- Soft shadow behind remote -->
+        <path
+            android:fillAlpha="0.30"
+            android:fillColor="#000000"
+            android:pathData="M43.5,27.5 h23 a5.5,5.5 0 0,1 5.5,5.5 v37 a5.5,5.5 0 0,1 -5.5,5.5 h-23 a5.5,5.5 0 0,1 -5.5,-5.5 v-37 a5.5,5.5 0 0,1 5.5,-5.5 z" />
+
+        <!-- Brushed silver aluminum body -->
+        <path android:pathData="M42.5,26 h23 a5.5,5.5 0 0,1 5.5,5.5 v37 a5.5,5.5 0 0,1 -5.5,5.5 h-23 a5.5,5.5 0 0,1 -5.5,-5.5 v-37 a5.5,5.5 0 0,1 5.5,-5.5 z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="71"
+                    android:endY="74"
+                    android:startX="37"
+                    android:startY="26"
+                    android:type="linear">
+                    <item
+                        android:color="#F4F7FB"
+                        android:offset="0.0" />
+                    <item
+                        android:color="#D5DDE8"
+                        android:offset="0.55" />
+                    <item
+                        android:color="#AEB9C9"
+                        android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Subtle metallic top edge highlight -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M42.5,26.6 h23 a4.9,4.9 0 0,1 4.9,4.9 v37 a4.9,4.9 0 0,1 -4.9,4.9 h-23 a4.9,4.9 0 0,1 -4.9,-4.9 v-37 a4.9,4.9 0 0,1 4.9,-4.9 z"
+            android:strokeAlpha="0.6"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="0.9" />
+
+        <!-- Signature dark circular clickpad ring -->
+        <path
+            android:fillColor="#262E3D"
+            android:pathData="M54,32.5 a10.5,10.5 0 1,0 0,21 a10.5,10.5 0 1,0 0,-21 z" />
+        <!-- Inner tactile center button -->
+        <path
+            android:fillColor="#3C4658"
+            android:pathData="M54,37.2 a5.8,5.8 0 1,0 0,11.6 a5.8,5.8 0 1,0 0,-11.6 z" />
+        <!-- Play triangle inside center button -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M52.3,40.2 L57.1,43.0 L52.3,45.8 Z" />
+
+        <!-- Subtle directional dots on outer clickpad ring -->
+        <path
+            android:fillColor="#95A4BA"
+            android:pathData="M54,34.3 a0.8,0.8 0 1,0 0,1.6 a0.8,0.8 0 1,0 0,-1.6 z" />
+        <path
+            android:fillColor="#95A4BA"
+            android:pathData="M54,50.1 a0.8,0.8 0 1,0 0,1.6 a0.8,0.8 0 1,0 0,-1.6 z" />
+        <path
+            android:fillColor="#95A4BA"
+            android:pathData="M45.3,42.2 a0.8,0.8 0 1,0 0,1.6 a0.8,0.8 0 1,0 0,-1.6 z" />
+        <path
+            android:fillColor="#95A4BA"
+            android:pathData="M62.7,42.2 a0.8,0.8 0 1,0 0,1.6 a0.8,0.8 0 1,0 0,-1.6 z" />
+
+        <!-- Two sleek dark tactile buttons below clickpad -->
+        <path
+            android:fillColor="#2F384A"
+            android:pathData="M47.2,57.2 a2.7,2.7 0 1,0 0,5.4 a2.7,2.7 0 1,0 0,-5.4 z" />
+        <path
+            android:fillColor="#2F384A"
+            android:pathData="M60.8,57.2 a2.7,2.7 0 1,0 0,5.4 a2.7,2.7 0 1,0 0,-5.4 z" />
+        <!-- Volume rocker pill below right -->
+        <path
+            android:fillColor="#2F384A"
+            android:pathData="M58.3,64.2 h5 a2.2,2.2 0 0,1 2.2,2.2 v4.5 a2.2,2.2 0 0,1 -2.2,2.2 h-5 a2.2,2.2 0 0,1 -2.2,-2.2 v-4.5 a2.2,2.2 0 0,1 2.2,-2.2 z" />
+    </group>
+
+    <!-- Chest Shirt Pocket (tucking lower half of the remote neatly inside) -->
+    <!-- Pocket shadow on remote -->
+    <path
+        android:fillAlpha="0.35"
+        android:fillColor="#081024"
+        android:pathData="M29,57.5 L79,57.5 L79,61 L29,61 Z" />
+
+    <!-- Main denim-navy chest pocket body (classic subtle pointed bottom) -->
+    <path android:pathData="M29,56.5 Q54,58.5 79,56.5 L79,73.5 Q79,77 75.5,78.8 L56.5,86.2 Q54,87.2 51.5,86.2 L32.5,78.8 Q29,77 29,73.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="79"
+                android:endY="87"
+                android:startX="29"
+                android:startY="56"
+                android:type="linear">
+                <item
+                    android:color="#2E4C7D"
+                    android:offset="0.0" />
+                <item
+                    android:color="#213861"
+                    android:offset="0.55" />
+                <item
+                    android:color="#162747"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Pocket top hem fold -->
+    <path
+        android:fillAlpha="0.22"
+        android:fillColor="#FFFFFF"
+        android:pathData="M29,56.5 Q54,58.5 79,56.5 L79,61.5 Q54,63.5 29,61.5 Z" />
+
+    <!-- Casual double stitch line along pocket top & outline -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M31.5,61.2 Q54,63.1 76.5,61.2"
+        android:strokeAlpha="0.55"
+        android:strokeColor="#8BB4E8"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.0" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M31.8,59.5 L31.8,73.0 Q31.8,75.2 34.0,76.3 L52.4,83.4 Q54,84.0 55.6,83.4 L74.0,76.3 Q76.2,75.2 76.2,73.0 L76.2,59.5"
+        android:strokeAlpha="0.45"
+        android:strokeColor="#8BB4E8"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.0" />
+</vector>

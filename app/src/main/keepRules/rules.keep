@@ -1,0 +1,20 @@
+# Keep kotlinx.serialization serializers & @Serializable models
+-keepattributes *Annotation*, InnerClasses
+-dontnote kotlinx.serialization.AnnotationsKt
+
+-keepclassmembers class kotlinx.serialization.json.** {
+    *** Companion;
+}
+-keepclasseswithmembers class kotlinx.serialization.json.** {
+    kotlinx.serialization.KSerializer serializer(...);
+}
+-keep,includedescriptorclasses class com.n4231.bluetoothlemusicremotecontroller.**$$serializer { *; }
+-keepclassmembers class com.n4231.bluetoothlemusicremotecontroller.** {
+    *** Companion;
+}
+-keepclasseswithmembers class com.n4231.bluetoothlemusicremotecontroller.** {
+    kotlinx.serialization.KSerializer serializer(...);
+}
+
+# Keep DataStore Preferences protobuf classes
+-keep class androidx.datastore.preferences.protobuf.** { *; }

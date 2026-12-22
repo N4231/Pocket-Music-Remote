@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Pocket Music Remote</string>
+    <string name="widget_description">曲の再生操作や接続中のリモコン端末を表示するウィジェット</string>
+    <string name="shortcut_play_pause_short">再生 / 停止</string>
+    <string name="shortcut_play_pause_long">再生 / 一時停止</string>
+    <string name="shortcut_next_short">次の曲</string>
+    <string name="shortcut_next_long">次の曲へスキップ</string>
+    <string name="shortcut_prev_short">前の曲</string>
+    <string name="shortcut_prev_long">前の曲へ戻る</string>
+</resources>

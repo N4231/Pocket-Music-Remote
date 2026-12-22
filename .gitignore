@@ -1,0 +1,37 @@
+# IDE / Android Studio
+.idea/
+*.iml
+
+# Gradle / Kotlin caches
+.gradle/
+.kotlin/
+.externalNativeBuild/
+.cxx/
+captures/
+.artifacts/
+
+# Build outputs & packaged artifacts
+build/
+app/debug/
+app/release/
+wear/debug/
+wear/release/
+*.apk
+*.ap_
+*.aab
+*.dex
+output-metadata.json
+mapping.txt
+
+# Local configuration & signing secrets
+local.properties
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+
+# OS / logs / dumps
+.DS_Store
+Thumbs.db
+*.log
+*.hprof

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:targetApi="n_mr1">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_media_play"
+        android:shortcutId="shortcut_play_pause"
+        android:shortcutLongLabel="@string/shortcut_play_pause_long"
+        android:shortcutShortLabel="@string/shortcut_play_pause_short">
+        <intent
+            android:action="com.n4231.bluetoothlemusicremotecontroller.shortcut.PLAY_PAUSE"
+            android:targetClass="com.n4231.bluetoothlemusicremotecontroller.ShortcutActionActivity"
+            android:targetPackage="com.n4231.bluetoothlemusicremotecontroller" />
+    </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_media_next"
+        android:shortcutId="shortcut_next"
+        android:shortcutLongLabel="@string/shortcut_next_long"
+        android:shortcutShortLabel="@string/shortcut_next_short">
+        <intent
+            android:action="com.n4231.bluetoothlemusicremotecontroller.shortcut.NEXT"
+            android:targetClass="com.n4231.bluetoothlemusicremotecontroller.ShortcutActionActivity"
+            android:targetPackage="com.n4231.bluetoothlemusicremotecontroller" />
+    </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_media_prev"
+        android:shortcutId="shortcut_prev"
+        android:shortcutLongLabel="@string/shortcut_prev_long"
+        android:shortcutShortLabel="@string/shortcut_prev_short">
+        <intent
+            android:action="com.n4231.bluetoothlemusicremotecontroller.shortcut.PREV"
+            android:targetClass="com.n4231.bluetoothlemusicremotecontroller.ShortcutActionActivity"
+            android:targetPackage="com.n4231.bluetoothlemusicremotecontroller" />
+    </shortcut>
+</shortcuts>
